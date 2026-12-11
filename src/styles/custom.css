@@ -90,7 +90,7 @@ html[data-has-sidebar]:not([data-has-toc]) {
 @media (min-width: 72rem) {
 	html[data-has-sidebar][data-has-toc] {
 		--docs-toc-width: 16.5rem;
-		--sl-content-width: 47rem;
+		--sl-content-width: 55rem;
 	}
 
 	/*
