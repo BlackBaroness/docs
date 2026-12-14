@@ -5,10 +5,6 @@ node_modules/
 .astro/
 dist/
 
-# pnpm
-.pnpm-store/
-pnpm-debug.log*
-
 # Environment variables
 .env
 .env.*
