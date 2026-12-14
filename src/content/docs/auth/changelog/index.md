@@ -394,7 +394,7 @@ title: "История версий"
 
 ![Постраничный вывод команды auth find player by ip](/docs/assets/auth/changelog/3.33.0/find-player-by-ip-pagination.webp)
 
-- ## 3.32.0 (12.6.2026)
+## 3.32.0 (12.6.2026)
 
 #### ✨ Новое
 
@@ -419,7 +419,7 @@ title: "История версий"
 - Встроенный сервер `paper (1.8.8)`.
 - Встроенный сервер `paper (latest)`.
 
-<video controls="controls" preload="none" loop muted>
+<video controls loading="lazy" autoplay muted loop playsinline>
     <source src="/docs/assets/auth/changelog/3.33.0/instant-methods-delay.webm" type="video/webm" />
     Your browser does not support this video.
 </video>
@@ -1143,14 +1143,14 @@ bot:
 
 - Команда `/auth find login by player [игрок] <страница>` - интерактивный поиск по всей истории входов игрока:
 
-<video controls="controls" preload="none" loop muted>
+<video controls loading="lazy" autoplay muted loop playsinline>
     <source src="/docs/assets/auth/changelog/3.2.0/find-login-by-player.webm" type="video/webm" />
     Your browser does not support this video.
 </video>
 
 - Пересмотрены и обновлены многие админские сообщения, чтобы привести их в единых стиль и сделать более понятными:
 
-<video controls="controls" preload="none" loop muted>
+<video controls loading="lazy" autoplay muted loop playsinline>
     <source src="/docs/assets/auth/changelog/3.2.0/backup.webm" type="video/webm" />
     Your browser does not support this video.
 </video>
