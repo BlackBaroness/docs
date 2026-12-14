@@ -4,6 +4,7 @@ import { satteri } from '@astrojs/markdown-satteri';
 import starlight from '@astrojs/starlight';
 import starlightImageZoom from 'starlight-image-zoom';
 import codeImport from './src/plugins/code-import.mjs';
+import lazyImages from './src/plugins/lazy-images.mjs';
 import legacyRedirectFiles from './src/plugins/legacy-redirect-files.mjs';
 import moreDirective from './src/plugins/more-directive.mjs';
 
@@ -15,6 +16,7 @@ export default defineConfig({
 		processor: satteri({
 			features: { directive: true },
 			mdastPlugins: [codeImport, moreDirective()],
+			hastPlugins: [lazyImages],
 		}),
 	},
 	integrations: [
