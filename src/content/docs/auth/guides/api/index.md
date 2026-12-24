@@ -11,15 +11,14 @@ API позволяет другим плагинам работать с Barones
 
 Добавьте [репозиторий BaronessAuth](https://maven.blackbaroness.riseiron.ru/#/rei-releases), затем подключите артефакт [`baronessauth-bungeecord-api`](https://maven.blackbaroness.riseiron.ru/#/rei-releases/io/github/blackbaroness/baronessauth-bungeecord-api).
 
-Для Gradle используйте `compileOnly`, для Maven — `<scope>provided</scope>`. Не включайте API в JAR своего плагина: во время работы его предоставляет BaronessAuth.
+Для Gradle используйте `compileOnly`, для Maven - `<scope>provided</scope>`. Не включайте API в JAR своего плагина: во время работы его предоставляет BaronessAuth.
 
 Также добавьте BaronessAuth в зависимости `bungee.yml`:
 
 ```yaml
-depends: [BaronessAuth]
+depends:
+  - BaronessAuth
 ```
-
-Примеры проверены по [API 3.38.0](https://maven.blackbaroness.inpoint.pro/rei-releases/io/github/blackbaroness/baronessauth-bungeecord-api/3.38.0/baronessauth-bungeecord-api-3.38.0.jar).
 
 ## Базовые операции
 
